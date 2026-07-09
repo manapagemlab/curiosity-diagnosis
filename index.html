@@ -86,7 +86,14 @@
     }
     .result h1 { color: #006400; font-size: clamp(28px, 4vw, 40px); }
     .result-image { margin-top: 18px; }
-    .result-image img { width: min(100%, 520px); display: block; border: 1px solid #dce8df; border-radius: 8px; }
+    .result-image img {
+      width: min(100%, 520px);
+      height: auto;
+      display: block;
+      object-fit: contain;
+      border: 1px solid #dce8df;
+      border-radius: 8px;
+    }
     .line-button {
       display: inline-flex;
       align-items: center;
